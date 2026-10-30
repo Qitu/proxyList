@@ -3,6 +3,7 @@
 
 # work
 DOMAIN,cssgd.com.cn
+DOMAIN,oa.cssgd.com.cn
 IP-ASN,132203
 
 # notion
@@ -17,9 +18,6 @@ DOMAIN-SUFFIX,notionusercontent.com
 # 腾讯云
 DOMAIN-SUFFIX,sql.tencentcdb.com,DIRECT
 DOMAIN-SUFFIX,rds.aliyuncs.com,DIRECT
-
-# 自建 VPS：直接访问时不经自身代理绕回（HK、JP、锐驰在 Surge.conf 里另有直连）
-IP-CIDR,144.34.233.218/32
 
 # UU 远程：P2P 打洞需直连；本名单在 Surge.conf 的 STUN 拒绝之前，可放行其 STUN
 PROCESS-NAME,/Applications/UURemote.app/

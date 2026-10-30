@@ -1,3 +1,6 @@
 # 海外代理（Surge.conf：✈️ 节点选择）
 # 自建服务，在 Cloudflare 后面：经香港约 66 ms，经美国约 162 ms
 DOMAIN-SUFFIX,e1ec.com
+
+# VMPal 虚拟机：Surge.conf 里本名单排在 STUN 拒绝之前，虚拟机流量整体走代理
+PROCESS-NAME,/Applications/VMPal.app/

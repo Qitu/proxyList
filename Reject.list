@@ -1,0 +1,7 @@
+# 拦截（Surge.conf：REJECT，排在所有规则之前）
+# 错误上报与统计
+DOMAIN-SUFFIX,sentry.io
+DOMAIN-SUFFIX,datadoghq.com
+
+# 应用
+PROCESS-NAME,/Applications/WeChatDataAnalysis.app/
