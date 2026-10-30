@@ -1,0 +1,8 @@
+# 国内出口（Surge.conf：🏠 国内出口）
+# 主域名在国内 DNS 无记录，规则判定解析失败后会落 FINAL 走美国，故按域名直接指定。
+
+# 字节 / 火山引擎 CDN
+DOMAIN-SUFFIX,doubaocdn.com
+DOMAIN-SUFFIX,volccdn.com
+DOMAIN-SUFFIX,volcvideo.com
+DOMAIN-SUFFIX,bytespeech.com

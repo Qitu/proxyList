@@ -1,0 +1,3 @@
+# 海外代理（Surge.conf：✈️ 节点选择）
+# 自建服务，在 Cloudflare 后面：经香港约 66 ms，经美国约 162 ms
+DOMAIN-SUFFIX,e1ec.com
