@@ -1,0 +1,5 @@
+# 协议保护（Surge.conf：REJECT），排在 Global/DIRECT 名单之后，以便其中的进程先放行
+# STUN 拒绝可能影响通话、游戏与 NAT 探测
+PROTOCOL,STUN
+# 传统 TCP DNS；可能影响依赖 TCP 53 的软件
+AND,((PROTOCOL,TCP), (DEST-PORT,53))

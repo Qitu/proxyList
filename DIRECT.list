@@ -6,14 +6,11 @@ DOMAIN,cssgd.com.cn
 DOMAIN,oa.cssgd.com.cn
 IP-ASN,132203
 
-# notion
-DOMAIN,http-inputs-notion.splunkcloud.com
-DOMAIN-SUFFIX,notion-static.com
-DOMAIN-SUFFIX,notion.com
-DOMAIN-SUFFIX,notion.new
-DOMAIN-SUFFIX,notion.site
-DOMAIN-SUFFIX,notion.so
-DOMAIN-SUFFIX,notionusercontent.com
+# Apple：iCloud 云盘与照片内容（国内有节点）
+DOMAIN-SUFFIX,icloud-content.com
+
+# 应用自带的阿里 DoH（Surge 自身加密 DNS 不经规则）
+IP-CIDR,223.5.5.5/32,no-resolve
 
 # 腾讯云
 DOMAIN-SUFFIX,sql.tencentcdb.com,DIRECT

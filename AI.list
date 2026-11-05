@@ -1,3 +1,6 @@
 # AI 服务（Surge.conf：✨ 智能助理），补 AIGC 名单
 DOMAIN-KEYWORD,anthropic
 DOMAIN-KEYWORD,claude
+
+# Apple 设备端模型资源；本名单排在 skk apple_cdn 直连名单之前
+DOMAIN-SUFFIX,ml.cdn-apple.com

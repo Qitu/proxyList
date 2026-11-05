@@ -3,3 +3,6 @@ DOMAIN-SUFFIX,raycast-releases.com
 DOMAIN-SUFFIX,snapcraftcontent.com
 DOMAIN-SUFFIX,kaguragamespatch.com
 DOMAIN-SUFFIX,mozilla.net
+
+# Homebrew 应用的全部流量
+PROCESS-NAME,/Applications/Homebrew.app/
