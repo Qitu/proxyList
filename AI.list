@@ -1,3 +1,4 @@
 # AI 服务补丁（Surge.conf：✨ 智能助理），补充 AIGC.list 未收录的条目
-# Vertex AI / Gemini Enterprise
+# Vertex AI / Gemini Enterprise（含 <region>-aiplatform.googleapis.com 区域端点）
 DOMAIN-SUFFIX,aiplatform.googleapis.com
+DOMAIN-WILDCARD,*-aiplatform.googleapis.com
