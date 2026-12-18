@@ -1,8 +1,3 @@
-# AI 服务（Surge.conf：✨ 智能助理），补 AIGC 名单
-DOMAIN-KEYWORD,anthropic
-DOMAIN-KEYWORD,claude
-# Vertex AI / Gemini Enterprise（锁定美区，避免落入含香港节点的优选线路）
-DOMAIN-KEYWORD,aiplatform.googleapis.com
-
-# Apple 设备端模型资源；本名单排在 skk apple_cdn 直连名单之前
-DOMAIN-SUFFIX,ml.cdn-apple.com
+# AI 服务补丁（Surge.conf：✨ 智能助理），补充 AIGC.list 未收录的条目
+# Vertex AI / Gemini Enterprise
+DOMAIN-SUFFIX,aiplatform.googleapis.com

@@ -1,4 +1,4 @@
-# 大流量下载（Surge.conf：📦 大流量），补 skk download 名单未收录的条目
+# 大流量下载补丁（Surge.conf：🍿 媒体大流量），补 skk download.conf 未收录的条目
 DOMAIN-SUFFIX,raycast-releases.com
 DOMAIN-SUFFIX,snapcraftcontent.com
 DOMAIN-SUFFIX,kaguragamespatch.com

@@ -2,17 +2,14 @@
 
 # work
 DOMAIN-SUFFIX,cssgd.com.cn
-IP-ASN,132203
 
 # Apple：iCloud 云盘与照片内容（国内有节点）
 DOMAIN-SUFFIX,icloud-content.com
 
 # 应用自带的阿里 DoH（Surge 自身加密 DNS 不经规则）
 IP-CIDR,223.5.5.5/32,no-resolve
+IP-CIDR,223.6.6.6/32,no-resolve
 
 # 腾讯云 / 阿里云数据库
 DOMAIN-SUFFIX,sql.tencentcdb.com
 DOMAIN-SUFFIX,rds.aliyuncs.com
-
-# UU 远程：P2P 打洞需直连；本名单在 Surge.conf 的 STUN 拒绝之前，可放行其 STUN
-PROCESS-NAME,/Applications/UURemote.app/
