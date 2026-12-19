@@ -9,5 +9,16 @@ DOMAIN-SUFFIX,models.dev
 DOMAIN-SUFFIX,creem.io
 DOMAIN-SUFFIX,buildmac.app
 
+# 轻量前端与 GitHub 静态资源（优先于 cdn.conf 走日本低延迟，大文件下载仍由 download.conf 走美国）
+DOMAIN,raw.githubusercontent.com
+DOMAIN,avatars.githubusercontent.com
+DOMAIN,camo.githubusercontent.com
+DOMAIN-SUFFIX,githubassets.com
+DOMAIN-SUFFIX,jsdelivr.net
+DOMAIN,cdnjs.cloudflare.com
+DOMAIN-SUFFIX,unpkg.com
+DOMAIN,fonts.googleapis.com
+DOMAIN,fonts.gstatic.com
+
 # VMPal 虚拟机：Surge.conf 里本名单排在 STUN 拒绝之前，虚拟机流量整体走代理
 PROCESS-NAME,/Applications/VMPal.app/
