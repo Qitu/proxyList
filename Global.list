@@ -2,5 +2,12 @@
 # 自建服务，在 Cloudflare 后面：经香港约 66 ms，经美国约 162 ms
 DOMAIN-SUFFIX,e1ec.com
 
+# 常用海外开发与效率服务（前置避免落入 FINAL 前触发本地 DNS 解析）
+DOMAIN-SUFFIX,supabase.com
+DOMAIN-SUFFIX,raycast.com
+DOMAIN-SUFFIX,models.dev
+DOMAIN-SUFFIX,creem.io
+DOMAIN-SUFFIX,buildmac.app
+
 # VMPal 虚拟机：Surge.conf 里本名单排在 STUN 拒绝之前，虚拟机流量整体走代理
 PROCESS-NAME,/Applications/VMPal.app/

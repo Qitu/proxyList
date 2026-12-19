@@ -1,5 +1,7 @@
-# 协议保护（Surge.conf：REJECT），排在 Global/DIRECT 名单之后，以便其中的进程先放行
-# STUN 拒绝可能影响通话、游戏与 NAT 探测
-PROTOCOL,STUN
+# 协议保护与无效地址快速拒绝（Surge.conf：REJECT），排在 Global/DIRECT 名单之后，以便其中的进程先放行
+# 注：PROTOCOL,STUN 已在 Surge.conf 本名单之前单独配置为 REJECT-DROP
 # 传统 TCP DNS；可能影响依赖 TCP 53 的软件
 AND,((PROTOCOL,TCP), (DEST-PORT,53))
+# RFC 6666 丢弃专用段与字节不可达内网 ULA，避免直连/兜底超时挂起
+IP-CIDR6,100::/64,no-resolve
+IP-CIDR6,fdbd:dc01:fe:1008::1/128,no-resolve

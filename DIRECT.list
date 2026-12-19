@@ -13,3 +13,6 @@ IP-CIDR,223.6.6.6/32,no-resolve
 # 腾讯云 / 阿里云数据库
 DOMAIN-SUFFIX,sql.tencentcdb.com
 DOMAIN-SUFFIX,rds.aliyuncs.com
+
+# 公共 NTP 校时直连（避免路由器与智能家居设备校时走海外代理）
+DOMAIN-SUFFIX,ntp.org
