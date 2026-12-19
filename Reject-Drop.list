@@ -1,0 +1,12 @@
+# 高频埋点与 HTTPDNS 静默丢弃（Surge.conf：REJECT-DROP），避免客户端秒级重试反复触发 REJECT→DROP 升级刷屏
+DOMAIN,t2.xiaohongshu.com
+DOMAIN,cm.bilibili.com
+DOMAIN,httpdns.bilivideo.com
+DOMAIN,gm.mmstat.com
+DOMAIN,wgo.mmstat.com
+DOMAIN,metrics1-drcn.dt.dbankcloud.cn
+DOMAIN,logservice.dbankcloud.cn
+DOMAIN,openlocation-drcn.platform.dbankcloud.com
+DOMAIN,msg.ptqy.gitv.tv
+DOMAIN,sdk.e.qq.com
+DOMAIN,collect.alipay.com

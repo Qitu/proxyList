@@ -1,0 +1,4 @@
+# 游戏平台补丁（Surge.conf：🇭🇰 港线专用），补充 Rabbit-Spec/Game.list 未收录的 Nintendo 独有条目
+DOMAIN-SUFFIX,nintendo.jp
+DOMAIN-SUFFIX,nintendo.com.au
+DOMAIN-SUFFIX,nintendowifi.net

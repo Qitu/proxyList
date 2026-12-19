@@ -1,0 +1,4 @@
+# Apple Intelligence / Siri 补丁（Surge.conf：🇺🇸 US-AnyTLS），补充 RocM301/Apple-AI.list 未收录的条目
+DOMAIN-SUFFIX,apple-relay.akamaized.net
+DOMAIN-SUFFIX,api-siri-prod.apple.com
+DOMAIN-SUFFIX,ml.cdn-apple.com
