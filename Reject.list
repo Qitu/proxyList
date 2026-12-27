@@ -5,3 +5,11 @@ DOMAIN-SUFFIX,datadoghq.com
 
 # 应用
 PROCESS-NAME,/Applications/WeChatDataAnalysis.app/
+
+# Datadog 浏览器端上报（各区域入口，datadoghq.com 之外的独立域名）
+DOMAIN-SUFFIX,datadoghq.eu
+DOMAIN-SUFFIX,browser-intake-datadoghq.com
+DOMAIN-SUFFIX,browser-intake-us3-datadoghq.com
+DOMAIN-SUFFIX,browser-intake-us5-datadoghq.com
+DOMAIN-SUFFIX,browser-intake-ap1-datadoghq.com
+DOMAIN-SUFFIX,browser-intake-ap2-datadoghq.com

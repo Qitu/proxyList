@@ -22,3 +22,18 @@ DOMAIN,fonts.gstatic.com
 
 # VMPal 虚拟机：Surge.conf 里本名单排在 STUN 拒绝之前，虚拟机流量整体走代理
 PROCESS-NAME,/Applications/VMPal.app/
+
+# 2026-12-27 本地 DNS 缓存中发现的海外域名（原先落入 FINAL 前会先查阿里 DNS）
+DOMAIN-SUFFIX,ipinfo.io
+DOMAIN-SUFFIX,ipcheck.ing
+DOMAIN-SUFFIX,test-ipv6.com
+DOMAIN-SUFFIX,geojs.io
+DOMAIN-SUFFIX,supabase.io
+DOMAIN-SUFFIX,mintlify.site
+DOMAIN-SUFFIX,branch.io
+DOMAIN-SUFFIX,customer.io
+DOMAIN-SUFFIX,siftscience.com
+DOMAIN-SUFFIX,online-metrix.net
+DOMAIN-SUFFIX,mathworks.com
+DOMAIN-SUFFIX,solargis.com
+DOMAIN-SUFFIX,mdpi-res.com

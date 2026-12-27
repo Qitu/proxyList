@@ -2,3 +2,19 @@
 # Vertex AI / Gemini Enterprise（含 <region>-aiplatform.googleapis.com 区域端点）
 DOMAIN-SUFFIX,aiplatform.googleapis.com
 DOMAIN-WILDCARD,*-aiplatform.googleapis.com
+
+# Claude 官方入站 IP 段（platform.claude.com/docs/en/api/ip-addresses；160.79.104.0/23 与 IPv6 段 AIGC.list 已收）
+IP-CIDR,153.61.224.0/22,no-resolve
+
+# AI 服务的登录、支付、人机验证与实名域名：与主域名同一出口，避免登录中途换 IP
+DOMAIN-SUFFIX,workos.com
+DOMAIN-SUFFIX,workoscdn.com
+DOMAIN-SUFFIX,clerk.com
+DOMAIN-SUFFIX,clerk.accounts.dev
+DOMAIN-SUFFIX,stripe.network
+DOMAIN-SUFFIX,stripecdn.com
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,arkoselabs.com
+DOMAIN-SUFFIX,funcaptcha.com
+DOMAIN-SUFFIX,withpersona.com
+DOMAIN-SUFFIX,yoti.com
