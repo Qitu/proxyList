@@ -1,0 +1,8 @@
+# FANZA 云游戏专用规则（Surge.conf：🇯🇵 日本节点）
+# 域名与已观测到的云游戏服务器 IP/端口段
+DOMAIN,cgproxy.cloud-gaming.myqcloud.com
+DOMAIN,d2ezz24t9nm0vu.cloudfront.net
+DOMAIN,metrics-cloud-gaming.crtrcloud.com
+AND,((IP-CIDR,43.153.140.251/32,no-resolve), (DEST-PORT,60000-60099))
+AND,((DEST-PORT,60038), (IP-CIDR,43.167.8.232/32,no-resolve))
+IP-CIDR,43.153.154.79/32,no-resolve
