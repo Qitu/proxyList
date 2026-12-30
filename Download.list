@@ -14,6 +14,7 @@ DOMAIN-SUFFIX,storage.googleapis.com
 DOMAIN-SUFFIX,gvt1.com
 
 # 漏网视频流媒体与社交图床 CDN
+DOMAIN-SUFFIX,olevod.com
 DOMAIN-SUFFIX,surrit.com
 DOMAIN-SUFFIX,tiktokcdn-us.com
 DOMAIN-SUFFIX,fbcdn.net

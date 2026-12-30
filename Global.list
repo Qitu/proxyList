@@ -9,7 +9,10 @@ DOMAIN-SUFFIX,notion.site
 DOMAIN,github.com
 DOMAIN,api.github.com
 DOMAIN,gist.github.com
-DOMAIN-SUFFIX,google.com
+DOMAIN,www.google.com
+DOMAIN,docs.google.com
+DOMAIN,calendar.google.com
+DOMAIN,drive.google.com
 DOMAIN-SUFFIX,gmail.com
 
 # 常用海外开发与效率服务（前置避免落入 FINAL 前触发本地 DNS 解析）
@@ -28,9 +31,6 @@ DOMAIN,cdnjs.cloudflare.com
 DOMAIN-SUFFIX,unpkg.com
 DOMAIN,fonts.googleapis.com
 DOMAIN,fonts.gstatic.com
-
-# VMPal 虚拟机：Surge.conf 里本名单排在 STUN 拒绝之前，虚拟机流量整体走代理
-PROCESS-NAME,/Applications/VMPal.app/
 
 # 2026-12-27 本地 DNS 缓存中发现的海外域名（原先落入 FINAL 前会先查阿里 DNS）
 DOMAIN-SUFFIX,ipinfo.io
