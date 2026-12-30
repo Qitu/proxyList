@@ -1,11 +1,20 @@
-# 海外代理（Surge.conf：✈️ 节点选择）
+# 低延迟核心白名单（Surge.conf：🛡️ 日美容灾，JP 优先、SH/JP 断连自动切 US）
 # 自建服务，在 Cloudflare 后面：经香港约 66 ms，经美国约 162 ms
 DOMAIN-SUFFIX,e1ec.com
+
+# 核心高频小包办公与开发交互（月流量小、对 RTT 敏感，锁定低延迟日美容灾）
+DOMAIN-SUFFIX,notion.so
+DOMAIN-SUFFIX,notion.com
+DOMAIN-SUFFIX,notion.site
+DOMAIN,github.com
+DOMAIN,api.github.com
+DOMAIN,gist.github.com
+DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,gmail.com
 
 # 常用海外开发与效率服务（前置避免落入 FINAL 前触发本地 DNS 解析）
 DOMAIN-SUFFIX,supabase.com
 DOMAIN-SUFFIX,raycast.com
-DOMAIN-SUFFIX,models.dev
 DOMAIN-SUFFIX,creem.io
 DOMAIN-SUFFIX,buildmac.app
 

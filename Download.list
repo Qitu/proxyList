@@ -1,8 +1,26 @@
-# 大流量下载补丁（Surge.conf：🍿 媒体大流量），补 skk download.conf 未收录的条目
+# 大流量下载与媒体 CDN 补丁（Surge.conf：🍿 媒体大流量 → US 2T 直连），补 skk download.conf 未收录的条目
 DOMAIN-SUFFIX,raycast-releases.com
 DOMAIN-SUFFIX,snapcraftcontent.com
 DOMAIN-SUFFIX,kaguragamespatch.com
 DOMAIN-SUFFIX,mozilla.net
+
+# X / Twitter 图片与视频媒体 CDN（月耗大、吞吐敏感）
+DOMAIN-SUFFIX,twimg.com
+
+# Google Drive 上传与 Google 静态下载/更新
+DOMAIN,drivefrontend-pa.googleapis.com
+DOMAIN,content-storage-download.googleapis.com
+DOMAIN-SUFFIX,storage.googleapis.com
+DOMAIN-SUFFIX,gvt1.com
+
+# 漏网视频流媒体与社交图床 CDN
+DOMAIN-SUFFIX,surrit.com
+DOMAIN-SUFFIX,tiktokcdn-us.com
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,yuntongclouds.com
+
+# 高频拉取的静态模型表（CodexBar 等）
+DOMAIN-SUFFIX,models.dev
 
 # Homebrew 应用的全部流量
 PROCESS-NAME,/Applications/Homebrew.app/
